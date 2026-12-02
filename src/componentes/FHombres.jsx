@@ -38,6 +38,7 @@ import { supabase } from "../supabaseClient";
 
 const FHombres = () => {
 
+  /*OBTENIENDO LOS DATOS DE SUPABASE*/
   const [fragancias, setFragancias] = useState([])
 
   useEffect(() => {

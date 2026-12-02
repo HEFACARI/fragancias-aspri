@@ -42,8 +42,7 @@ const Banner = () => {
 
         <motion.img className='mx-auto mt-5 relative z-0' src={baner} alt="baner" variants={slideUp(0.3)} initial="initial" animate="animate"/>
 
-        <img src={img2} className='mx-auto mt-5'/>
-
+    
       </div>
       <div className='grid grid-cols-2 md:grid-cols-4 max-w-7xl mx-auto bg-blue-950/90 mt-5 px-5 py-5 mb-20 gap-5'>
         {fragancias.map((fra) => (

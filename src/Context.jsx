@@ -1,3 +1,5 @@
+//Estado sin guardar los elementos del carrito
+
 // import { createContext, useState } from "react"
 
 
@@ -15,6 +17,9 @@
 
 // export default ContextProvider
 
+
+
+//Estado guardando los elementos del carrito
 import { createContext, useState } from "react";
 
 export const Context = createContext()
